@@ -21,9 +21,8 @@ Por ejemplo:
 
 3. Cuando en la página se tienen imágenes enlazadas o bien enlaces, se deben revisar que cumplan con los siguientes puntos:
 * Los enlaces no llevan el atributo title.
-* Si el enlace es una imagen es necesario que en el atributo `alt` exista un texto descriptivo.
-Por ejemplo:
-![Facebook](https://www.dfs.com/medias/Card-1x1-Facebook-smallr15.png?context=bWFzdGVyfGltYWdlc3w1MDI5fGltYWdlL3BuZ3xpbWFnZXMvaDM0L2hmMi84OTE1OTk4NjM4MTEwLnBuZ3xkY2E1MGEyYjViNDYxNTk4YzdlOTg4OWViYTQ4OGI0MzJiNjhkODRiMzcxZDE2OTdmZjExODNhNjZmZmEzOGIy)
+* Si el enlace es una imagen es necesario que en el atributo `alt` exista un texto descriptivo.Por ejemplo:
+![Redes sociales](http://sectorweb.mx/wp-content/uploads/2016/07/redes-sociales.png)
 ``` html
 <a href="#">
  <img alt="Facebook de QuantumIT" src="/..."> 
