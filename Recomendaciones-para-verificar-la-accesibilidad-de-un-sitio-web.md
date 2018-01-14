@@ -23,7 +23,8 @@ Por ejemplo:
 * Los enlaces no llevan el atributo title.
 * Si el enlace es una imagen es necesario que en el atributo `alt` exista un texto descriptivo.
 Por ejemplo:
-![Facebook](https://www.dfs.com/medias/Card-1x1-Facebook-smallr15.png?context=bWFzdGVyfGltYWdlc3w1MDI5fGltYWdlL3BuZ3xpbWFnZXMvaDM0L2hmMi84OTE1OTk4NjM4MTEwLnBuZ3xkY2E1MGEyYjViNDYxNTk4YzdlOTg4OWViYTQ4OGI0MzJiNjhkODRiMzcxZDE2OTdmZjExODNhNjZmZmEzOGIy)``` html
+![Facebook](https://www.dfs.com/medias/Card-1x1-Facebook-smallr15.png?context=bWFzdGVyfGltYWdlc3w1MDI5fGltYWdlL3BuZ3xpbWFnZXMvaDM0L2hmMi84OTE1OTk4NjM4MTEwLnBuZ3xkY2E1MGEyYjViNDYxNTk4YzdlOTg4OWViYTQ4OGI0MzJiNjhkODRiMzcxZDE2OTdmZjExODNhNjZmZmEzOGIy)
+``` html
 <a href="#">
  <img alt="Facebook de QuantumIT" src="/..."> 
 </a>
