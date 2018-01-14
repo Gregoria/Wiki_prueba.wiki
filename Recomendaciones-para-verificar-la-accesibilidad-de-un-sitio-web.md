@@ -15,7 +15,7 @@ Por ejemplo:
 Por ejemplo:
 ![Iphone](https://cdn57.androidauthority.net/wp-content/uploads/2016/09/Apple-iPhone-7-1340x754.jpg)
 ``` html
-<img **alt=""** src="/..."> 
+<img alt="" src="/..."> 
 ```
 **Nota:** si las imágenes se utilizan como fondos, lo ideal seria que estas estuvieran dentro de una hoja de estilos
 
@@ -26,7 +26,7 @@ Por ejemplo:
 ![Facebook](https://image.flaticon.com/icons/svg/174/174848.svg)
 ``` html
 <a href="#">
- <img **alt="Facebook de QuantumIT"** src="/..."> 
+ <img alt="Facebook de QuantumIT" src="/..."> 
 </a>
 ```
 
